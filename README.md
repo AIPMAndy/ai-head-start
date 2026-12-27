@@ -1,5 +1,7 @@
 # 如何让孩子靠AI赢在起跑线
 
+[星觉教育官网 · AwakeEDU](https://kid.a6no1.cn/) · [在线阅读本篇](https://kid.a6no1.cn/guides/ai-head-start/) · [全部 7 篇家长教程](https://kid.a6no1.cn/guides/)
+
 **给想帮孩子一把，又不想替孩子做完的家长。** 拿出家里已经有的东西，从孩子愿意多聊五分钟的事开始。一个月选一条路线，做一件别人能试、孩子能改的作品。
 
 [下载 22 页家长手册](print/ai-head-start.pdf)　·　[只打印 5 张活动纸](print/family-cards.pdf)　·　[第一次用 AI](guide/setup.md)　·　[一个月怎么排](guide/month.md)
@@ -51,4 +53,4 @@
 
 这一本从家长陪练出发，适合想把孩子的兴趣变成长期项目的家庭。孩子刚接触 AI，想先弄明白如何提问、检查和纠错，可以从姊妹篇 [《如何让小学生学会 AI》](https://github.com/AIPMAndy/ai-for-kids) 开始。两本均能独立使用。
 
-[星觉教育 AwakeEDU](https://game.a6no1.cn/kids/) · Andy · [CC BY 4.0 使用与改编](LICENSE) · [贡献新玩法](CONTRIBUTING.md)
+[Andy](https://github.com/AIPMAndy) · 星觉教育 AwakeEDU · [CC BY 4.0 使用与改编](LICENSE) · [贡献新玩法](CONTRIBUTING.md)
