@@ -60,3 +60,7 @@
 这一本从家长陪练出发，适合想把孩子的兴趣变成长期项目的家庭。孩子刚接触 AI，想先弄明白如何提问、检查和纠错，可以从姊妹篇 [《如何让小学生学会 AI》](https://github.com/AIPMAndy/ai-for-kids) 开始。两本均能独立使用。
 
 [Andy](https://github.com/AIPMAndy) · 星觉教育 AwakeEDU · [CC BY 4.0 使用与改编](LICENSE) · [贡献新玩法](CONTRIBUTING.md)
+
+---
+
+微信：`AIPMAndy` · 公司官网：[www.a6no1.cn](https://www.a6no1.cn/) · 个人官网：[metaver.vip](https://metaver.vip/)
